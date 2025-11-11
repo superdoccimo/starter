@@ -1,0 +1,14 @@
+name: Bug report
+description: Create a report to help us improve
+title: "[bug] "
+labels: [bug]
+body:
+  - type: input
+    id: env
+    attributes: { label: Environment, placeholder: "OS / Python version" }
+  - type: textarea
+    id: repro
+    attributes: { label: Steps to Reproduce, placeholder: "Commands / inputs" }
+  - type: textarea
+    id: expected
+    attributes: { label: Expected vs Actual }

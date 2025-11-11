@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest an idea
+title: "[feat] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What and Why }
+  - type: textarea
+    id: how
+    attributes: { label: Possible approach }
